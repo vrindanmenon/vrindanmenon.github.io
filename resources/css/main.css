@@ -33,9 +33,7 @@ html{
 @media only screen and (max-width: 800px){
 
     p{
-
         font-size: 0.8rem;
-
     }
 
 }
@@ -53,7 +51,6 @@ body{
 h1,h2,h3,h4,h5,h6{
 
     font-family: 'Josefin Sans', serif;
-
     font-weight: 500;
 
 }
@@ -63,13 +60,9 @@ h1,h2,h3,h4,h5,h6{
 a{
 
     text-decoration: none;
-
     color: #913b80;
-
     font-size: 1.2rem;
-
     font-family: 'Karla', sans-serif;
-
     font-weight: 500;
 
 }
@@ -237,29 +230,18 @@ p{
 body{
 
     width: 100vw;
-
     height: auto;
 
 }
 
 
-
-
-
-.bg-container{
-
-    height:100vh;
-
+.bg-container {
+    height: 100vh;
     width: 100vw;
-
     background-image: url(../images/bannerImg.png);
-
     background-repeat: no-repeat;
-
-    background-position: center;
-
-    background-size: cover;
-
+    background-position: center center;
+    background-size: 100% 100%;
 }
 
 
@@ -481,39 +463,41 @@ Vertical cards
 header{
 
     height: 15vh; 
-
     text-align: center;
 
 }
 
 
 
-.logo{
-
-    height: 50%;
-
-    margin-top: 4px;
-
+.logo {
+    height: 65%;
+    width: auto;
+    max-width: 300px;
+    margin-top: 6px;
 }
-
-
 
 .primary-nav{
 
     font-family: 'Karla', sans-serif;
+    margin-top: 8px;
 
 }
 
 
+.primary-nav .desktop-view li a {
+    color: #315B43;
+    font-weight: 600;
+}
 
+.primary-nav .desktop-view li a:hover {
+    color: #A85E45;
+}
 
 
 .primary-nav .desktop-view li{
 
     display: inline-block;
-
     text-align: center;
-
     padding: 15px ;
 
 }
@@ -522,19 +506,11 @@ header{
 
 .menu-icon{
 
-
-
     position: absolute;
-
     top: 40px;
-
     right: 30px;
-
     display: none;
-
     width: 26px;
-
-
 
 }
 
@@ -583,25 +559,15 @@ header{
     #primary-nav-mobile-view{
 
         display: block;
-
         height: 100%;
-
         width: 0;
-
         overflow: hidden;
-
         position: absolute;
-
         top:0;
-
         right: 0;
-
         background-color: #00b170d0;
-
         text-align: right;
-
         z-index: 2;
-
         transition: width 500ms ease;
 
     }
@@ -631,7 +597,6 @@ header{
     #primary-nav-mobile-view li a{
 
         font-size: 1.2rem;
-
         color: white;
 
     }
