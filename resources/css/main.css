@@ -1,26 +1,18 @@
-
-
 /*Google fonts import - Josefin Sans and Karla*/
 
-@import url('https\://fonts.googleapis.com/css2?family=Karla:ital,wght\@0,300;0,400;0,500;0,700;1,300;1,400&family=Lora:wght\@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400&family=Lora:wght@400;500;600;700&display=swap');
 
-@import url('https\://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght\@0,200;0,300;0,400;0,500;0,600;0,700;1,300&display=swap');
-
-
-
-
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,300&display=swap');
 
 /*
 
-  \========================================
+  ========================================
 
   Custom styles
 
-  \========================================
+  ========================================
 
 */
-
-
 
 html{
 
@@ -28,17 +20,15 @@ html{
 
 }
 
-
-
 @media only screen and (max-width: 800px){
 
     p{
+
         font-size: 0.8rem;
+
     }
 
 }
-
-
 
 body{
 
@@ -46,28 +36,27 @@ body{
 
 }
 
-
-
 h1,h2,h3,h4,h5,h6{
 
     font-family: 'Josefin Sans', serif;
+
     font-weight: 500;
 
 }
-
-
 
 a{
 
     text-decoration: none;
+
     color: #913b80;
+
     font-size: 1.2rem;
+
     font-family: 'Karla', sans-serif;
+
     font-weight: 500;
 
 }
-
-
 
 a:hover {
 
@@ -75,15 +64,11 @@ a:hover {
 
 }
 
-
-
 nav li{
 
     padding-left: 20px;
 
 }
-
-
 
 h1{ 
 
@@ -91,15 +76,11 @@ h1{
 
 }
 
-
-
 h2{
 
     font-size: 2rem;
 
 }
-
-
 
 h3{
 
@@ -107,15 +88,11 @@ h3{
 
 }
 
-
-
 h4{
 
     font-size: 1.5rem;
 
 }
-
-
 
 h5{
 
@@ -123,15 +100,11 @@ h5{
 
 }
 
-
-
 h6{
 
     font-size: 1rem;
 
 }
-
-
 
 p{
 
@@ -145,21 +118,15 @@ p{
 
 }
 
-
-
-
-
 /*
 
-  \========================================
+  ========================================
 
   Clearfix - to contain floats
 
-  \========================================
+  ========================================
 
 */
-
-
 
 .group:before,
 
@@ -181,31 +148,25 @@ p{
 
   clear: both;
 
-  \*zoom: 1;
+  *zoom: 1;
 
 }
 
-
-
-
-
 /*
 
-  \========================================
+  ========================================
 
   Grid
 
-  \========================================
+  ========================================
 
 */
 
+*,
 
+*:before,
 
-\*,
-
-\*:before,
-
-\*:after {
+*:after {
 
   -webkit-box-sizing: border-box;
 
@@ -215,8 +176,6 @@ p{
 
 }
 
-
-
 .container{
 
     width: 100vw;
@@ -225,38 +184,42 @@ p{
 
 }
 
-
-
 body{
 
     width: 100vw;
+
     height: auto;
 
 }
 
-
 .bg-container {
+
     height: 100vh;
     width: 100vw;
     background-image: url(../images/bannerImg.png);
     background-repeat: no-repeat;
     background-position: center center;
     background-size: 100% 100%;
+
 }
 
-
+@media (max-width: 768px) {
+    .bg-container {
+        background-size: cover;
+        background-position: center center;
+        background-repeat: no-repeat;
+    }
+}
 
 /*
 
-\==========================
+==========================
 
 Horizontal cards
 
-\==========================
+==========================
 
 */
-
-
 
 .horizontal-card{
 
@@ -280,8 +243,6 @@ Horizontal cards
 
 }
 
-
-
 .horizontal-card img{
 
     max-width: 40%;
@@ -294,8 +255,6 @@ Horizontal cards
 
 }
 
-
-
 .horizontal-card .card-text {
 
     max-width: 60%;
@@ -303,8 +262,6 @@ Horizontal cards
     padding: 15px;
 
 }
-
-
 
 .horizontal-card h4{
 
@@ -314,19 +271,13 @@ Horizontal cards
 
 }
 
-
-
 .horizontal-card p{
 
     margin-bottom: 10px;
 
 }
 
-
-
 @media only screen and (max-width: 800px){
-
-
 
     .horizontal-card{
 
@@ -336,23 +287,17 @@ Horizontal cards
 
     }
 
-
-
     .horizontal-card img{
 
         max-width: 60%;
 
     }
 
-
-
     .horizontal-card .card-text{
 
        max-width: 90%;
 
     }
-
-
 
     .horizontal-card h4{
 
@@ -370,23 +315,17 @@ Horizontal cards
 
     }
 
-
-
 }
-
-
 
 /*
 
-\==========================
+==========================
 
 Vertical cards
 
-\==========================
+==========================
 
 */
-
-
 
 .vertical-card {
 
@@ -398,8 +337,6 @@ Vertical cards
 
 }
 
-
-
 .vertical-card img{
 
     max-width: 90%;
@@ -410,8 +347,6 @@ Vertical cards
 
 }
 
-
-
 .vertical-card .card-text{
 
     width: 65%;
@@ -419,8 +354,6 @@ Vertical cards
     padding: 15px;
 
 }
-
-
 
 .vertical-card h4{
 
@@ -430,11 +363,7 @@ Vertical cards
 
 }
 
-
-
 .vertical-card p{
-
-
 
     font-size: 1.2rem;
 
@@ -442,194 +371,169 @@ Vertical cards
 
 }
 
-
-
 /*
 
-  \========================================
+  ========================================
 
   Header
 
-  \========================================
+  ========================================
 
 */
 
+/* Header and primary navigation */
 
-
-/*Header*/
-
-
-
-header{
-
-    height: 15vh; 
+header {
+    position: relative;
+    z-index: 100;
+    isolation: isolate;
+    min-height: 155px;
+    height: auto;
+    width: 100%;
     text-align: center;
-
+    padding-top: 8px;
 }
-
-
 
 .logo {
-    height: 65%;
-    width: auto;
-    max-width: 300px;
-    margin-top: 6px;
+    display: block;
+    width: 290px;
+    max-width: 90%;
+    height: auto;
+    margin: 0 auto;
+    object-fit: contain;
 }
 
-.primary-nav{
-
+.primary-nav {
+    position: relative;
+    z-index: 101;
     font-family: 'Karla', sans-serif;
-    margin-top: 8px;
-
+    margin-top: 12px;
+    pointer-events: auto;
 }
 
+.primary-nav .desktop-view {
+    position: relative;
+    z-index: 102;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.primary-nav .desktop-view li {
+    display: inline-block;
+    text-align: center;
+    padding: 10px 15px;
+}
 
 .primary-nav .desktop-view li a {
-    color: #315B43;
-    font-weight: 600;
+    position: relative;
+    display: inline-block;
+    color: #254C3A;
+    font-family: 'Karla', sans-serif;
+    font-size: 1.2rem;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+    pointer-events: auto;
+    transition: color 0.25s ease;
 }
 
 .primary-nav .desktop-view li a:hover {
-    color: #A85E45;
+    color: #B66A43;
 }
 
-
-.primary-nav .desktop-view li{
-
-    display: inline-block;
-    text-align: center;
-    padding: 15px ;
-
-}
-
-
-
-.menu-icon{
-
+.menu-icon {
     position: absolute;
-    top: 40px;
-    right: 30px;
+    top: 35px;
+    right: 25px;
+    z-index: 105;
     display: none;
-    width: 26px;
-
+    width: 28px;
+    cursor: pointer;
 }
 
-
-
-#primary-nav-mobile-view{
-
+#primary-nav-mobile-view {
     display: none;
-
 }
 
-
-
-/* Mobile view - Primary navigation*/
-
-
-
-@media only screen and (max-width: 800px){
-
-
-
-    .logo{
-
-        float: left;
-
+/* Mobile primary navigation */
+@media only screen and (max-width: 800px) {
+    header {
+        min-height: 100px;
+        padding: 8px 15px;
     }
 
-
+    .logo {
+        width: 220px;
+        max-width: 75%;
+        height: auto;
+        margin: 0;
+    }
 
     .primary-nav .desktop-view {
-
         display: none;
-
     }
 
-
-
-    .menu-icon{
-
+    .menu-icon {
         display: block;
-
     }
 
-
-
-    #primary-nav-mobile-view{
-
+    #primary-nav-mobile-view {
         display: block;
-        height: 100%;
-        width: 0;
-        overflow: hidden;
-        position: absolute;
-        top:0;
+        position: fixed;
+        top: 0;
         right: 0;
-        background-color: #00b170d0;
+        width: 0;
+        height: 100vh;
+        overflow: hidden;
+        background-color: rgba(37, 76, 58, 0.97);
         text-align: right;
-        z-index: 2;
+        z-index: 1000;
         transition: width 500ms ease;
-
+        white-space: nowrap;
     }
 
-    .close-icon{
-
+    .close-icon {
         width: 26px;
-
-        margin: 30px 30px;
-
-        }
-
-
-
-    #primary-nav-mobile-view li{
-
-
-
-        padding: 20px;
-
-
-
+        margin: 30px;
+        cursor: pointer;
     }
 
+    #primary-nav-mobile-view ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
 
+    #primary-nav-mobile-view li {
+        padding: 18px 25px;
+    }
 
-    #primary-nav-mobile-view li a{
-
+    #primary-nav-mobile-view li a {
+        display: inline-block;
         font-size: 1.2rem;
-        color: white;
-
+        font-family: 'Karla', sans-serif;
+        font-weight: 600;
+        color: #FBF3E4;
+        text-decoration: none;
+        cursor: pointer;
     }
 
-
-
-    #primary-nav-mobile-view li a:hover{
-
-        color: black;
-
+    #primary-nav-mobile-view li a:hover {
+        color: #E5B66F;
     }
-
-
-
 }
 
-
-
-
-
 /*Section Hero*/
-
-
 
 .hero{
 
     height: 80vh;
 
     position: relative;
+    z-index: 1;
 
 }
-
-
 
 .hero h1{
 
@@ -643,8 +547,6 @@ header{
 
     text-align: right;
 
-
-
     font-family: 'Josefin Sans', serif;
 
     color: white;
@@ -657,8 +559,6 @@ header{
 
 }
 
-
-
 .hero h1 span{
 
     color: yellow;
@@ -667,8 +567,6 @@ header{
 
 }
 
-
-
 .hero button{
 
     position: absolute;
@@ -676,8 +574,6 @@ header{
     bottom: 18%;
 
     right:8%;
-
-
 
     background-color: #00b171;
 
@@ -690,8 +586,6 @@ header{
     padding: 10px 30px;
 
 }
-
-
 
 button a{
 
@@ -707,15 +601,9 @@ button a{
 
 }
 
-
-
 /* Mobile view - Hero section*/
 
-
-
 @media only screen and (max-width: 800px){
-
-
 
     .hero h1{
 
@@ -723,35 +611,23 @@ button a{
 
     }
 
-
-
     .hero h1 span{
 
         font-size: 2.2rem;
 
     }
 
-
-
 }
-
-
 
 /*Footer*/
 
-
-
 footer{
-
-
 
     height: 5vh;
 
     line-height: 5vh;
 
 }
-
-
 
 footer small{
 
@@ -763,23 +639,17 @@ footer small{
 
 }
 
-
-
 /*
 
-  \========================================
+  ========================================
 
   Subpages
 
-  \========================================
+  ========================================
 
 */
 
-
-
 .banner-wrapper {
-
-
 
     background-image: linear-gradient(to bottom right, rgb(217, 230, 109), rgb(115, 230, 230));    
 
@@ -788,10 +658,6 @@ footer small{
     width: 100%;
 
 }
-
-
-
-
 
 .banner-img{
 
@@ -805,8 +671,6 @@ footer small{
 
 }
 
-
-
 .hero h2{
 
     text-align: center;
@@ -819,8 +683,6 @@ footer small{
 
 }
 
-
-
 .posts {
 
     margin-top: 20px;
@@ -831,33 +693,23 @@ footer small{
 
     flex-wrap: wrap;
 
-
-
     align-items: center;
 
     justify-content: space-around;
 
-
-
 }
-
-
 
 /*
 
-  \========================================
+  ========================================
 
   Portfolio page
 
-  \========================================
+  ========================================
 
 */
 
-
-
 .design-subsection {
-
-
 
     text-align: center;
 
@@ -865,11 +717,7 @@ footer small{
 
     width: 100%;
 
-
-
 }
-
-
 
 .design-subsection h3 {
 
@@ -883,11 +731,7 @@ footer small{
 
 }
 
-
-
 .design-overview {
-
-
 
     height: fit-content;
 
@@ -903,8 +747,6 @@ footer small{
 
 }
 
-
-
 .design-overview img{
 
     max-width: 60%;
@@ -914,8 +756,6 @@ footer small{
     margin: 0 auto;
 
 }
-
-
 
 .design-overview h4 {
 
@@ -927,25 +767,15 @@ footer small{
 
     text-transform: uppercase;
 
-
-
 }
-
-
 
 .design-overview p {
 
     padding: 15px;
 
-
-
 }
 
-
-
 .design-overview a {
-
-
 
     display: inline-block;
 
@@ -963,8 +793,6 @@ footer small{
 
 }
 
-
-
 .image-grid{
 
     display: flex;
@@ -974,8 +802,6 @@ footer small{
     padding: 10px;
 
 }
-
-
 
 .image-grid img{
 
@@ -995,10 +821,6 @@ footer small{
 
 }
 
-
-
-
-
 @media only screen and (max-width: 800px){
 
     .image-grid img{
@@ -1017,21 +839,15 @@ footer small{
 
 }
 
-
-
 /*
 
-  \========================================
+  ========================================
 
   About Me page
 
-  \========================================
+  ========================================
 
 */
-
-
-
-
 
 .aboutme-banner{
 
@@ -1042,8 +858,6 @@ footer small{
     background-color: rgb(14, 14, 14);
 
 }
-
-
 
 .profile-section {
 
@@ -1065,8 +879,6 @@ footer small{
 
 }
 
-
-
 .profile-section img{
 
     width: 20%;
@@ -1085,8 +897,6 @@ footer small{
 
 }
 
-
-
 p .hobby-text{
 
     color: #57ffc1;
@@ -1095,15 +905,11 @@ p .hobby-text{
 
 }
 
-
-
 p .past-exp-text{
 
     color:  #00b171;
 
 }
-
-
 
 .profile-section h2 {
 
@@ -1116,8 +922,6 @@ p .past-exp-text{
     margin-bottom: 22px; 
 
 }
-
-
 
 .profile-section p{
 
@@ -1135,8 +939,6 @@ p .past-exp-text{
 
 }
 
-
-
 @media only screen and (max-width: 800px){
 
     .profile-section{
@@ -1145,15 +947,11 @@ p .past-exp-text{
 
     }
 
-
-
     .profile-section img{
 
         width: 50%;
 
     }
-
-
 
     .profile-section .profile-text{
 
@@ -1165,23 +963,17 @@ p .past-exp-text{
 
 }
 
-
-
 /*
 
-  \========================================
+  ========================================
 
   Article page
 
-  \========================================
+  ========================================
 
 */
 
-
-
 .article-content{
-
-
 
     margin: 20px auto;
 
@@ -1193,8 +985,6 @@ p .past-exp-text{
 
 }
 
-
-
 .article-content img{
 
     width: 60%;
@@ -1203,19 +993,11 @@ p .past-exp-text{
 
 }
 
-
-
 .article-content h3{
-
-
 
     padding: 20px;
 
-
-
 }
-
-
 
 /* ========================================
 
@@ -1223,13 +1005,9 @@ p .past-exp-text{
 
    Unified Editorial Layout
 
-\======================================== */
-
-
+======================================== */
 
 /* ================= BASE TYPOGRAPHY ================= */
-
-
 
 body {
 
@@ -1243,8 +1021,6 @@ body {
 
 }
 
-
-
 a {
 
   color: #7a2d91;
@@ -1253,19 +1029,13 @@ a {
 
 }
 
-
-
 a:hover {
 
   text-decoration: underline;
 
 }
 
-
-
 /* ================= LAYOUT STRUCTURE ================= */
-
-
 
 .blog-layout {
 
@@ -1281,11 +1051,7 @@ a:hover {
 
 }
 
-
-
 /* ================= SIDEBAR ================= */
-
-
 
 .blog-sidebar {
 
@@ -1301,8 +1067,6 @@ a:hover {
 
 }
 
-
-
 .sidebar-inner {
 
   display: flex;
@@ -1311,15 +1075,11 @@ a:hover {
 
 }
 
-
-
 .sidebar-nav {
 
   margin-bottom: 12px;
 
 }
-
-
 
 .sidebar-nav-link {
 
@@ -1335,8 +1095,6 @@ a:hover {
 
 }
 
-
-
 .sidebar-divider {
 
   border: none;
@@ -1347,8 +1105,6 @@ a:hover {
 
 }
 
-
-
 .blog-sidebar h3,
 
 .blog-sidebar h4 {
@@ -1358,8 +1114,6 @@ a:hover {
   margin-bottom: 12px;
 
 }
-
-
 
 /* Search row */
 
@@ -1374,8 +1128,6 @@ a:hover {
   margin-bottom: 25px;
 
 }
-
-
 
 .blog-sidebar-search {
 
@@ -1392,8 +1144,6 @@ a:hover {
   margin-bottom: 0;
 
 }
-
-
 
 .search-btn {
 
@@ -1415,15 +1165,11 @@ a:hover {
 
 }
 
-
-
 .search-btn:hover {
 
   background-color: #913b80;
 
 }
-
-
 
 /* Tags */
 
@@ -1432,8 +1178,6 @@ a:hover {
   margin-top: 8px;
 
 }
-
-
 
 .tag-cloud-link {
 
@@ -1453,11 +1197,7 @@ a:hover {
 
 }
 
-
-
 /* ================= MAIN CONTENT ================= */
-
-
 
 .blog-content {
 
@@ -1467,21 +1207,13 @@ a:hover {
 
 }
 
-
-
-
-
 /* ================= BLOG LIST PAGE ================= */
-
-
 
 .blog-list {
 
   margin-top: 10px;
 
 }
-
-
 
 .blog-content-title {
 
@@ -1492,8 +1224,6 @@ a:hover {
   font-weight: bold;
 
 }
-
-
 
 .post-card {
 
@@ -1507,8 +1237,6 @@ a:hover {
 
 }
 
-
-
 .post-card-title {
 
   font-size: 26px;
@@ -1521,15 +1249,11 @@ a:hover {
 
 }
 
-
-
 .post-preview-tags {
 
   margin-top: 18px;
 
 }
-
-
 
 .post-preview-tag {
 
@@ -1544,8 +1268,6 @@ a:hover {
   opacity: 0.8;
 
 }
-
-
 
 .blog-content-meta {
 
@@ -1565,8 +1287,6 @@ a:hover {
 
 }
 
-
-
 .post-card-content {
 
   margin-top: 15px;
@@ -1578,8 +1298,6 @@ a:hover {
   line-height: 1.75;
 
 }
-
-
 
 .read-more-link {
 
@@ -1593,19 +1311,13 @@ a:hover {
 
 }
 
-
-
 /* ================= SINGLE BLOG POST ================= */
-
-
 
 .blog-post {
 
   margin-top: 10px;
 
 }
-
-
 
 .blog-post h1 {
 
@@ -1620,8 +1332,6 @@ a:hover {
   letter-spacing: 0.5px;
 
 }
-
-
 
 .post-date {
 
@@ -1641,8 +1351,6 @@ a:hover {
 
 }
 
-
-
 .blog-post p {
 
   font-size: 1.22rem;
@@ -1655,8 +1363,6 @@ a:hover {
 
 }
 
-
-
 .blog-post strong {
 
   font-weight: 700;
@@ -1664,8 +1370,6 @@ a:hover {
   color: #111;
 
 }
-
-
 
 .blog-post h2 {
 
@@ -1681,8 +1385,6 @@ a:hover {
 
 }
 
-
-
 .blog-post h3 {
 
   margin-top: 40px;
@@ -1693,8 +1395,6 @@ a:hover {
 
 }
 
-
-
 .blog-post img {
 
   width: 100%;
@@ -1704,8 +1404,6 @@ a:hover {
   border-radius: 6px;
 
 }
-
-
 
 .blog-post blockquote {
 
@@ -1721,8 +1419,6 @@ a:hover {
 
 }
 
-
-
 .blog-post ul,
 
 .blog-post ol {
@@ -1735,15 +1431,11 @@ a:hover {
 
 }
 
-
-
 .blog-post ul {
 
   list-style-type: disc;
 
 }
-
-
 
 .blog-post ol {
 
@@ -1751,11 +1443,7 @@ a:hover {
 
 }
 
-
-
 .blog-post li {
-
-
 
   margin-bottom: 10px;
 
@@ -1769,8 +1457,6 @@ a:hover {
 
 }
 
-
-
 .blog-post li a { 
 
   font-family: inherit; 
@@ -1783,15 +1469,11 @@ a:hover {
 
 }
 
-
-
 /* ========================================
 
    BLOG PAGE ONLY — MOBILE SIDEBAR
 
-\======================================== */
-
-
+======================================== */
 
 .mobile-topbar {
 
@@ -1801,19 +1483,13 @@ a:hover {
 
 }
 
-
-
 /* ========================================
 
    BLOG MOBILE VIEW ONLY
 
-\======================================== */
-
-
+======================================== */
 
 @media only screen and (max-width: 900px) {
-
-
 
   .blog-layout {
 
@@ -1825,8 +1501,6 @@ a:hover {
 
   }
 
-
-
   .blog-content {
 
     max-width: 100%;
@@ -1834,8 +1508,6 @@ a:hover {
     padding: 28px 22px;
 
   }
-
-
 
   .mobile-topbar {
 
@@ -1859,8 +1531,6 @@ a:hover {
 
   }
 
-
-
   .mobile-menu-toggle {
 
     background: none;
@@ -1875,8 +1545,6 @@ a:hover {
 
   }
 
-
-
   .mobile-title {
 
     font-size: 1.05rem;
@@ -1886,8 +1554,6 @@ a:hover {
     font-family: 'Karla', sans-serif;
 
   }
-
-
 
   .blog-layout .blog-sidebar {
 
@@ -1915,15 +1581,11 @@ a:hover {
 
   }
 
-
-
   .blog-layout .blog-sidebar.sidebar-open {
 
     left: 0;
 
   }
-
-
 
   .blog-layout .tag-cloud,
 
@@ -1933,8 +1595,6 @@ a:hover {
 
   }
 
-
-
   .blog-content-title {
 
     font-size: 2.4rem;
@@ -1942,8 +1602,6 @@ a:hover {
     line-height: 1.2;
 
   }
-
-
 
   .blog-post h1 {
 
@@ -1953,15 +1611,11 @@ a:hover {
 
   }
 
-
-
   .post-card-title {
 
     font-size: 1.6rem;
 
   }
-
-
 
   .blog-post p {
 
@@ -1973,29 +1627,19 @@ a:hover {
 
 }
 
-
-
-
-
-
-
 /* ========================================
 
    Projects list — Learning spaces
 
    Unified Editorial Layout
 
-\======================================== */
-
-
+======================================== */
 
 /* ========================================
 
    PROJECT THEME
 
-\======================================== */
-
-
+======================================== */
 
 .project-theme .post-link,
 
@@ -2003,13 +1647,9 @@ a:hover {
 
 .project-theme a {
 
-
-
   color: #355c7d;
 
 }
-
-
 
 .project-theme .sidebar-divider,
 
@@ -2017,47 +1657,29 @@ a:hover {
 
 .project-theme .post-date {
 
-
-
   border-color: #355c7d;
 
 }
 
-
-
 .project-theme .mobile-title {
-
-
 
   color: #355c7d;
 
 }
-
-
 
 .project-theme .blog-sidebar h3,
 
 .project-theme .blog-sidebar h4 {
 
-
-
   color: #355c7d;
 
 }
-
-
-
-
-
-
 
 .lab-launch {
 
   margin: 2rem 0;
 
 }
-
-
 
 .lab-button {
 
@@ -2077,11 +1699,9 @@ a:hover {
 
   font-size: 1rem;
 
-  transition: background 0.2s ease, transform 0.2s ease;
+  transition: *background* 0.2s ease, transform 0.2s ease;
 
 }
-
-
 
 .lab-button:hover {
 
@@ -2095,11 +1715,11 @@ a:hover {
 
 }
 
-
-
 /* ========================================
+
   Lab button — mobile
-   ======================================== */
+
+   \======================================== */
 
 @media only screen and (max-width: 600px){
 
@@ -2112,19 +1732,24 @@ a:hover {
    .lab-button{
 
       display: block;
-
       width: 100%;
-
       box-sizing: border-box;
-
       padding: 0.9rem 1rem;
-
       font-size: 1rem;
-
       line-height: 1.3;
-
       text-align: center;
 
    }
+
+}
+
+/* Mobile layout adjustments */
+@media screen and (max-width: 768px) {
+
+    .bg-container {
+        background-size: cover;
+        background-position: center center;
+        background-repeat: no-repeat;
+    }
 
 }
