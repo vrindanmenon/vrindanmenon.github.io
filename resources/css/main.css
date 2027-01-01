@@ -694,30 +694,25 @@ header {
 .hero h1 {
 
     position: absolute;
-
     bottom: 30%;
-
-    right: 8%;
-
-    width: min(55vh, 55%);
-
+    right: 5%;
+    width: min(65%, 760px);
     text-align: right;
-
     font-family: 'Josefin Sans', serif;
-
-    color: #fff;
-
+    font-size: 2.5rem;
     line-height: 1.35;
-
+    color: #FFF8E8;
+    z-index: 2;
+    text-shadow: 0 2px 8px rgba(20, 35, 25, 0.55);
     letter-spacing: 0.5px;
-
     font-weight: 500;
 
 }
 
 .hero h1 span {
 
-    color: #f2e900;
+   color: #F5CE62;
+    text-shadow: 0 2px 8px rgba(20, 35, 25, 0.65);
 
     font-size: 3rem;
 
@@ -1131,6 +1126,53 @@ footer small{
     font-size: 1.12rem;
     line-height: 1.8;
     margin-top: 28px;
+}
+
+.social-intro {
+    margin-top: 30px !important;
+    margin-bottom: 12px !important;
+    color: #477A50 !important;
+    font-family: 'Lora', serif !important;
+}
+
+.profile-social-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    padding-top: 8px;
+}
+
+.profile-social-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #315B43;
+    font-family: 'Karla', sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.profile-social-links a i {
+    font-size: 1.2rem;
+}
+
+.profile-social-links a:hover {
+    color: #B66A43;
+}
+
+.gradient-text {
+    background: linear-gradient(
+        90deg,
+        #315B43,
+        #77966B,
+        #B66A43
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
 }
 
 /* Mobile */
